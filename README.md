@@ -8,7 +8,7 @@ Faça o **fork** deste repositório para o seu grupo do GitLab e desenvolva nele
 
 O procedimento de fork e configuração do grupo é o mesmo usado nas tarefas da disciplina, descrito em [Instruções para submissão de tarefas](https://tads-ufpr-alexkutzke.github.io/ds122-alexkutzke/instrucoes_submissao_tarefas_e_trabalhos.html).
 
-O enunciado completo — requisitos de cada entrega, prazos e critérios de avaliação — está no UFPR Virtual.
+O enunciado completo — requisitos de cada entrega, prazos e critérios de avaliação — está na [Especificação do trabalho prático](https://tads-ufpr-alexkutzke.github.io/ds122-alexkutzke/especificacao_trabalho_02_26.html).
 
 ## Diário de bordo
 
