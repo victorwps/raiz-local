@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    background-color: #f5f1e8;
+    color: #222;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #315c3a;
+    color: #fff;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    padding: 0.5rem;
+}
+
+nav a:hover {
+    background-color: #26492e;
+}
+
+nav a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.produtos-grid article {
+    padding: 1rem;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 1px 1px 8px rgb(0, 0, 0, 0.15);
+}
+
+.produtos-grid figure {
+    margin: 0;
+}
+
+.produtos-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.produtos-grid figcaption {
+    margin-top: 0.75rem;
+}
+
+.produtos-grid h3 {
+    margin-top: 0;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #315c3a;
+    color: #fff;
+}
+
+footer p {
+    margin: 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+input, select, textarea {
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus
+{
+    outline: 2px solid #315c3a;
+    outline-offset: 3px;
+}
+
+button {
+    background-color: #315c3a;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.6rem;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #26492e;
+}
+
+button:focus-visible {
+    outline: 2px solid #315c3a;
+    outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+    .produtos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .produtos-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
