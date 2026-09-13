@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" aria-label="Imagem de exemplo">
+  <rect width="320" height="240" fill="#e6e6e6"/>
+  <rect x="8" y="8" width="304" height="224" fill="none" stroke="#999" stroke-width="2"/>
+  <path d="M60 190 L120 110 L165 165 L200 130 L260 190 Z" fill="#b3b3b3"/>
+  <circle cx="235" cy="70" r="22" fill="#c9c9c9"/>
+  <text x="160" y="222" font-family="sans-serif" font-size="16" fill="#666" text-anchor="middle">imagem do produto</text>
+</svg>
