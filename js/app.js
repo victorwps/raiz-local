@@ -79,3 +79,43 @@ function filtrarProdutos() {
 
     renderizarProdutos(produtosFiltrados);
 }
+
+const formContato = document.getElementById('form-contato');
+
+if (formContato) {
+    const feedbackDiv = document.createElement('div');
+    feedbackDiv.id = 'mensagem-feedback';
+    formContato.parentNode.insertBefore(feedbackDiv, formContato);
+
+    formContato.addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        const nome = document.getElementById('nome').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const assunto = document.getElementById('assunto').value;
+        const mensagem = document.getElementById('mensagem').value.trim();
+
+        if (!nome || !email || !assunto || !mensagem) {
+            feedbackDiv.style.color = '#c0392b';
+            feedbackDiv.style.backgroundColor = '#f9ebea';
+            feedbackDiv.style.border = '1px solid #e74c3c';
+            feedbackDiv.style.padding = '0.75rem';
+            feedbackDiv.style.borderRadius = '8px';
+            feedbackDiv.style.marginBottom = '1rem';
+            feedbackDiv.style.fontWeight = 'bold';
+            feedbackDiv.textContent = 'Por favor, preencha todos os campos obrigatórios.';
+            return;
+        }
+
+        feedbackDiv.style.color = '#27ae60';
+        feedbackDiv.style.backgroundColor = '#eafaf1';
+        feedbackDiv.style.border = '1px solid #2ecc71';
+        feedbackDiv.style.padding = '0.75rem';
+        feedbackDiv.style.borderRadius = '8px';
+        feedbackDiv.style.marginBottom = '1rem';
+        feedbackDiv.style.fontWeight = 'bold';
+        feedbackDiv.textContent = 'Mensagem enviada com sucesso! Obrigado pelo contato.';
+
+        formContato.reset();
+    });
+}

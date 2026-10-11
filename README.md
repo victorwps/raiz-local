@@ -48,7 +48,15 @@ O código HTML e CSS foi desenvolvido pelo aluno, utilizando as explicações e 
 
 ### Entrega 2 — Interatividade com JavaScript
 
-*(o que foi implementado, dificuldades encontradas e como foram resolvidas)*
+### Entrega 2 — Interatividade com JavaScript
+
+Nesta entrega foram implementadas as funcionalidades dinâmicas e de interatividade do sistema utilizando JavaScript.
+
+Os produtos do catálogo deixaram de ser estáticos no HTML e passaram a ser carregados a partir do arquivo `produtos.json` utilizando a API `fetch()`, sendo renderizados dinamicamente no DOM. Foi implementado um sistema de filtros combináveis que permite ao usuário buscar produtos por nome (evento `input` em tempo real) e por faixa de preço mínimo e máximo. Produtos que possuem desconto superior a 10% recebem destaque visual condicional com borda e etiqueta através da aplicação de classes CSS via JavaScript.
+
+No formulário de contato, foi adicionada validação customizada em JavaScript para interceptar o evento `submit`, impedindo o recarregamento da página com `preventDefault()`, validando o preenchimento dos campos e exibindo mensagens de feedback visual de sucesso ou erro diretamente no DOM.
+
+As principais dificuldades encontradas foram ajustar a manipulação assíncrona do `fetch()` com o tratamento adequado de erros e garantir a combinação harmoniosa dos filtros de busca textual e faixa de preço simultaneamente. Esses problemas foram resolvidos organizando a lógica de filtragem em funções centralizadas e testando as interações no navegador.
 
 ### Entrega 3 — Back-end com PHP + MySQL
 
