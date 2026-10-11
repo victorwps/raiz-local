@@ -14,7 +14,7 @@
         "preco": 24.90,
         "imagem": "imagens/produto.svg",
         "desconto": 0
-    }
+    },
     {
         "id": 3,
         "nome": "Geleia de Morango",
@@ -22,7 +22,7 @@
         "preco": 18.50,
         "imagem": "imagens/produto.svg",
         "desconto": 10
-    }
+    },
     {
         "id": 4,
         "nome": "Chá de Ervas",
@@ -30,7 +30,7 @@
         "preco": 16.90,
         "imagem": "imagens/produto.svg",
         "desconto": 0
-    }
+    },
     {
         "id": 5,
         "nome": "Sabonete Natural",
@@ -38,7 +38,7 @@
         "preco": 12.90,
         "imagem": "imagens/produto.svg",
         "desconto": 5
-    }
+    },
     {
         "id": 6,
         "nome": "Granola Artesanal",
@@ -46,7 +46,7 @@
         "preco": 22.90,
         "imagem": "imagens/produto.svg",
         "desconto": 0
-    }
+    },
     {
         "id": 7,
         "nome": "Vela de Cera Vegetal",
@@ -54,7 +54,7 @@
         "preco": 29.90,
         "imagem": "imagens/produto.svg",
         "desconto": 20
-    }
+    },
     {
         "id": 8,
         "nome": "Cesta Local",
