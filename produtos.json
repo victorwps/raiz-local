@@ -1,0 +1,66 @@
+[
+    {
+        "id": 1,
+        "nome": "Café Artesanal",
+        "descricao": "Café produzido por pequenos produtores locais, com grãos selecionados e torra artesanal.",
+        "preco": 28.90,
+        "imagem": "imagens/produto.svg",
+        "desconto": 15
+    },
+    {
+        "id": 2,
+        "nome": "Mel Orgânico",
+        "descricao": "Mel orgânico produzido por pequenos apicultores, sem adição de conservantes ou outros ingredientes.",
+        "preco": 24.90,
+        "imagem": "imagens/produto.svg",
+        "desconto": 0
+    }
+    {
+        "id": 3,
+        "nome": "Geleia de Morango",
+        "descricao": "Geleia artesanal preparada com morangos selecionados e ingredientes naturais, produzida em pequena escala.",
+        "preco": 18.50,
+        "imagem": "imagens/produto.svg",
+        "desconto": 10
+    }
+    {
+        "id": 4,
+        "nome": "Chá de Ervas",
+        "descricao": "Mistura de ervas selecionadas de pequenos produtores, preparada para uma infusão aromática e natural.",
+        "preco": 16.90,
+        "imagem": "imagens/produto.svg",
+        "desconto": 0
+    }
+    {
+        "id": 5,
+        "nome": "Sabonete Natural",
+        "descricao": "Sabonete produzido artesanalmente com ingredientes naturais e embalagem de baixo impacto ambiental.",
+        "preco": 12.90,
+        "imagem": "imagens/produto.svg",
+        "desconto": 5
+    }
+    {
+        "id": 6,
+        "nome": "Granola Artesanal",
+        "descricao": "Granola preparada em pequena escala com cereais, sementes e frutas selecionadas, sem conservantes artificiais.",
+        "preco": 22.90,
+        "imagem": "imagens/produto.svg",
+        "desconto": 0
+    }
+    {
+        "id": 7,
+        "nome": "Vela de Cera Vegetal",
+        "descricao": "Vela produzida com cera vegetal e fragrâncias selecionadas, utilizando recipiente que pode ser reutilizado.",
+        "preco": 29.90,
+        "imagem": "imagens/produto.svg",
+        "desconto": 20
+    }
+    {
+        "id": 8,
+        "nome": "Cesta Local",
+        "descricao": "Seleção de produtos artesanais de pequenos produtores locais reunidos em uma única cesta.",
+        "preco": 59.90,
+        "imagem": "imagens/produto.svg",
+        "desconto": 12
+    }
+]
