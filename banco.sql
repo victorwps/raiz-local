@@ -38,3 +38,6 @@ INSERT INTO produtos (nome, descricao, preco, imagem, categoria, desconto) VALUE
 ('Granola Artesanal', 'Granola preparada em pequena escala com cereais, sementes e frutas selecionadas, sem conservantes artificiais.', 22.90, 'imagens/produto.svg', 'Alimentos', 0),
 ('Vela de Cera Vegetal', 'Vela produzida com cera vegetal e fragrâncias selecionadas, utilizando recipiente que pode ser reutilizado.', 29.90, 'imagens/produto.svg', 'Decoracao', 20),
 ('Cesta Local', 'Seleção de produtos artesanais de pequenos produtores locais reunidos em uma única cesta.', 59.90, 'imagens/produto.svg', 'Alimentos', 12);
+
+INSERT INTO usuarios (nome, email, senha) VALUES
+('Admin Raiz Local', 'admin@raizlocal.com', '$2y$12$wnoOfAbpGNM8zghGGUZ3COfPqGWzgJBwCa6xzz9YZMa9I6gZz1HnO');

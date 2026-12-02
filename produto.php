@@ -37,6 +37,9 @@ $produto = mysqli_fetch_assoc($resultado);
                     <a href="contato.php">Contato</a>
                 </li>
                 <li>
+                    <a href="login.php">Admin</a>
+                </li>
+                <li>
                     <a href="sobre.html">Sobre</a>
                 </li>
             </ul>

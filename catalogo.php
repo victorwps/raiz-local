@@ -59,6 +59,9 @@ $resultado = mysqli_stmt_get_result($stmt);
                     <a href="contato.php">Contato</a>
                 </li>
                 <li>
+                    <a href="login.php">Admin</a>
+                </li>
+                <li>
                     <a href="sobre.html">Sobre</a>
                 </li>
             </ul>
