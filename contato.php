@@ -33,7 +33,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         mysqli_stmt_bind_param($stmt, "ssss", $nome, $email, $assunto, $mensagem);
 
         if (mysqli_stmt_execute($stmt)) {
-            $sucesso = "Chamado registrado com sucesso!";
+            $sucesso = "Mensagem enviada com sucesso!";
             $nome = $email = $assunto = $mensagem = "";
         } else {
             $erros[] = "Erro ao salvar no banco de dados.";
