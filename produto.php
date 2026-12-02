@@ -34,7 +34,7 @@ $produto = mysqli_fetch_assoc($resultado);
                     <a href="catalogo.php">Catálogo</a>
                 </li>
                 <li>
-                    <a href="contato.html">Contato</a>
+                    <a href="contato.php">Contato</a>
                 </li>
                 <li>
                     <a href="sobre.html">Sobre</a>

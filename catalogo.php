@@ -56,7 +56,7 @@ $resultado = mysqli_stmt_get_result($stmt);
                     <a href="catalogo.php">Catálogo</a>
                 </li>
                 <li>
-                    <a href="contato.html">Contato</a>
+                    <a href="contato.php">Contato</a>
                 </li>
                 <li>
                     <a href="sobre.html">Sobre</a>
