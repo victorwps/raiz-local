@@ -72,7 +72,10 @@ main {
 .produtos-grid img {
     display: block;
     width: 100%;
-    height: auto;
+    height: 185px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 6px;
 }
 
 .produtos-grid figcaption {
@@ -95,6 +98,15 @@ footer {
 
 footer p {
     margin: 0;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+footer a:hover {
+    opacity: 0.85;
 }
 
 form {
@@ -163,6 +175,111 @@ button:focus-visible {
     font-weight: bold;
     display: inline-block;
     margin-bottom: 0.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 1rem;
+}
+
+th, td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e0dcd3;
+}
+
+th {
+    background-color: #315c3a;
+    color: #fff;
+}
+
+main a {
+    color: #315c3a;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+main a:hover {
+    color: #26492e;
+    border-bottom-color: #26492e;
+}
+
+.produtos-grid article a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+    background-color: #315c3a;
+    color: #fff;
+    border-radius: 8px;
+    border-bottom: none;
+}
+
+.produtos-grid article a:hover {
+    background-color: #26492e;
+    color: #fff;
+}
+
+table td a {
+    display: inline-block;
+    padding: 0.6rem 0.9rem;
+    margin-right: 0.35rem;
+    background-color: #315c3a;
+    color: #fff;
+    border-radius: 8px;
+    border-bottom: none;
+}
+
+table td a:hover {
+    background-color: #26492e;
+    color: #fff;
+}
+
+table td button {
+    background-color: #a93226;
+}
+
+table td button:hover {
+    background-color: #87261c;
+}
+
+main > article {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.15);
+}
+
+main > article img {
+    display: block;
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+main > article a {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.6rem 1.2rem;
+    background-color: #315c3a;
+    color: #fff;
+    border-radius: 8px;
+    border-bottom: none;
+}
+
+main > article a:hover {
+    background-color: #26492e;
+    color: #fff;
 }
 
 @media (max-width: 900px) {

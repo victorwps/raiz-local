@@ -15,7 +15,7 @@ $id_edit = "";
 $nome = "";
 $descricao = "";
 $preco = "";
-$imagem = "imagens/produto.svg";
+$imagem = "imagens/";
 $categoria = "";
 $desconto = "0";
 
@@ -176,7 +176,7 @@ $resultado = mysqli_query($conn, "SELECT * FROM produtos ORDER BY id DESC");
 
         <section>
             <h3>Itens Cadastrados</h3>
-            <table border="1" cellpadding="8" style="width: 100%; border-collapse: collapse;">
+            <table>
                 <thead>
                     <tr>
                         <th>ID</th>
@@ -212,10 +212,8 @@ $resultado = mysqli_query($conn, "SELECT * FROM produtos ORDER BY id DESC");
     </main>
 
     <footer>
-        <p>Raiz Local</p>
-        <p>Desenvolvido por Victor Willian Prado e Santos GRR20263282</p>
-        <p>TADS - UFPR</p>
-        <p>DS122 - Desenvolvimento Web 1 - Prof. Alex Kutzke</p>
+        <p>&copy; 2026 Raiz Local — Catálogo de Produtos Artesanais e Sustentáveis</p>
+        <p>Desenvolvido por <a href="https://github.com/victorwps" target="_blank" rel="noopener">Victor Willian</a></p>
     </footer>
 
 </body>

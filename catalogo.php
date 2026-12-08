@@ -112,10 +112,8 @@ $resultado = mysqli_stmt_get_result($stmt);
     </main>
 
     <footer>
-        <p>Raiz Local</p>
-        <p>Desenvolvido por Victor Willian Prado e Santos GRR20263282</p>
-        <p>TADS - UFPR</p>
-        <p>DS122 - Desenvolvimento Web 1 - Prof. Alex Kutzke</p>
+        <p>&copy; 2026 Raiz Local — Catálogo de Produtos Artesanais e Sustentáveis</p>
+        <p>Desenvolvido por <a href="https://github.com/victorwps" target="_blank" rel="noopener">Victor Willian</a></p>
     </footer>
 
 </body>
